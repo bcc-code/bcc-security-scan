@@ -12,4 +12,5 @@ github_pin_exceptions := {
 	"bcc-code/bcc-platform-deploy/.github/workflows/landing-zone.yml@main",
 	"bcc-code/bcc-platform-deploy/.github/workflows/terraform.yml@main",
 	"bcc-code/bcc-developer-docs-deploy@v1",
+    "bcc-code/preview-environments/.github/workflows/preview.yml@main",
 }
